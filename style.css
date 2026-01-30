@@ -1,0 +1,14 @@
+.container{
+    background-color: palegoldenrod;
+    border: 3px solid gray;
+    width: 65%;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px;
+    background-image: url(math-bg.jpg);
+   
+    font-family: "Overpass", sans-serif;
+    font-size: 20px
+}
+
+
